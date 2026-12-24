@@ -8,7 +8,7 @@
     image enhancement, evaluated with a Mediterranean deep-sea video-derived dataset.
 - year: '2026'
   identifier: Paper
-  title: ''
-  url: '#'
+  title: 'DeepSea-Net: A Mediterranean Sea Image Dataset for Underwater Marine Organism Detection'
+  url: 'https://arxiv.org/pdf/2512.05960000'
   description: Curated Mediterranean deep-sea ROV imagery dataset with taxonomic annotations
     supporting automated detection and benthic organism monitoring.
