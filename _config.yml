@@ -1,0 +1,30 @@
+title: AI4DeepSea
+description: Development of Artificial Intelligence for the Study of Communities in Deep Marine Environments
+url: "https://munsifali11.github.io"
+baseurl: "/AI4DeepSea"
+lang: en
+markdown: kramdown
+permalink: /posts/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+sass:
+  style: compressed
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .github

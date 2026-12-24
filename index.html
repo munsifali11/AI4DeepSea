@@ -1,0 +1,108 @@
+---
+title: AI4DeepSea
+description: Development of Artificial Intelligence for the Study of Communities in Deep Marine Environments
+permalink: /
+---
+<section class="hero">
+  <div class="hero-image" style="background-image:linear-gradient(90deg,rgba(8,29,42,.94) 0%,rgba(8,29,42,.76) 48%,rgba(8,29,42,.22) 100%),url('{{ site.data.about.hero_image | relative_url }}')"></div>
+  <div class="container hero-content">
+    <div class="eyebrow eyebrow-light">RIMAR · STAZIONE ZOOLOGICA ANTON DOHRN</div>
+    <h1>Exploring the deep sea.<br><em>Intelligently.</em></h1>
+    <p class="hero-subtitle">{{ site.data.about.subtitle | escape }}</p>
+    <p class="hero-description">{{ site.data.about.description | escape }}</p>
+    <div class="hero-actions">
+      <a class="button button-light" href="{{ '/platforms.html' | relative_url }}">Explore our platforms <span>→</span></a>
+      <a class="button button-ghost" href="{{ '/blog.html' | relative_url }}">Research and methods</a>
+    </div>
+    <div class="hero-note"><span class="pulse-dot"></span> AI-assisted marine observation and biodiversity monitoring</div>
+  </div>
+  <div class="hero-index"><span>01</span><span>UNDERWATER INTELLIGENCE</span></div>
+</section>
+
+<section class="intro-section section-pad" id="about">
+  <div class="container intro-grid">
+    <div><div class="eyebrow">ABOUT THE PROJECT</div><h2>Turning ocean data<br>into <em>understanding.</em></h2></div>
+    <div class="intro-copy">
+      <p class="lead">{{ site.data.about.description | escape }}</p>
+      <p>AI4DeepSea connects marine operations, curated underwater imagery and modern computer-vision methods. Our goal is to support more consistent observation of deep-sea communities and develop practical tools for scientific monitoring.</p>
+      <a class="text-link" href="{{ '/platforms.html' | relative_url }}">Discover the research platforms <span>↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad section-muted" id="platforms">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow">FIELD TECHNOLOGY</div><h2>Platforms beneath<br>the surface</h2></div><a class="text-link" href="{{ '/platforms.html' | relative_url }}">View all platforms <span>→</span></a></div>
+    <div class="card-grid platform-grid">
+      {% for item in site.data.platforms limit:3 %}
+      <a class="visual-card" href="{{ '/platforms.html' | relative_url }}">
+        <div class="card-image"><img src="{{ item.image | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy"><span class="image-arrow">↗</span></div>
+        <div class="card-body"><div class="card-kicker">RESEARCH PLATFORM</div><h3>{{ item.title | escape }}</h3><p>{{ item.description | escape }}</p></div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="latest-news">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow">UPDATES FROM THE FIELD</div><h2>Latest news</h2></div><a class="text-link" href="{{ '/news.html' | relative_url }}">All news and updates <span>→</span></a></div>
+    <div class="card-grid news-grid">
+      {% for item in site.data.news limit:3 %}
+      <a class="news-card" href="{{ item.url | relative_url }}">
+        <div class="news-image"><img src="{{ item.image | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy"></div>
+        <div class="news-card-content"><div class="card-kicker">AI4DEEPSEA UPDATE</div><h3>{{ item.title | escape }}</h3><p>{{ item.description | escape }}</p><span class="read-more">Read update <b>→</b></span></div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="team-section section-pad" id="team">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow eyebrow-light">THE PEOPLE BEHIND THE WORK</div><h2>Research team</h2></div><p class="section-aside">Marine science, robotics and artificial intelligence working together.</p></div>
+    <div class="team-grid">
+      {% for person in site.data.team %}
+      <a class="team-card" href="{{ person.url }}" target="_blank" rel="noopener">
+        <div class="team-photo"><img src="{{ person.image | relative_url }}" alt="{{ person.alt | escape }}" loading="lazy"></div>
+        <div class="team-info"><h3>{{ person.name | escape }}</h3><p>{{ person.role | escape }}</p><span>Institutional profile ↗</span></div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section-pad section-muted" id="blog-posts">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow">KNOWLEDGE AND METHODS</div><h2>Research posts</h2></div><a class="text-link" href="{{ '/blog.html' | relative_url }}">Explore all posts <span>→</span></a></div>
+    <div class="card-grid post-grid">
+      {% for post in site.posts limit:3 %}
+      <a class="post-card" href="{{ post.url | relative_url }}">
+        {% if post.image %}<div class="post-image"><img src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}" loading="lazy"></div>{% endif %}
+        <div class="post-card-content"><div class="card-kicker">{{ post.date | date: "%d %B %Y" }} · {{ post.category | escape }}</div><h3>{{ post.title | escape }}</h3><p>{{ post.excerpt | strip_html | escape }}</p><span class="read-more">Read article <b>→</b></span></div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section-pad publications-section" id="publications">
+  <div class="container">
+    <div class="section-heading"><div><div class="eyebrow">SCIENTIFIC OUTPUT</div><h2>Selected publications</h2></div></div>
+    <div class="publication-list">
+      {% for pub in site.data.publications %}
+      {% if pub.title and pub.title != '' %}
+      {% if pub.url and pub.url != '#' %}
+      <a class="publication-item" href="{{ pub.url }}" target="_blank" rel="noopener">
+      {% else %}
+      <div class="publication-item publication-no-link">
+      {% endif %}
+        <div class="publication-year">{{ pub.year }}</div><div class="publication-main"><div class="card-kicker">{{ pub.identifier | escape }}</div><h3>{{ pub.title | escape }}</h3><p>{{ pub.description | escape }}</p></div><span class="publication-arrow">{% if pub.url and pub.url != '#' %}↗{% else %}•{% endif %}</span>
+      {% if pub.url and pub.url != '#' %}</a>{% else %}</div>{% endif %}
+      {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="contact-band" id="contact"><div class="container contact-inner"><div><div class="eyebrow eyebrow-light">COLLABORATE WITH US</div><h2>Better observation.<br><em>Deeper understanding.</em></h2></div><a class="button button-light" href="mailto:ali.munsif@szn.it" aria-label="Email ali.munsif@szn.it">ali.munsif@szn.it <span>↗</span></a></div></section>

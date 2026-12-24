@@ -1,0 +1,12 @@
+---
+title: Marine platforms
+description: Research platforms and underwater technologies supporting AI4DeepSea.
+permalink: /platforms.html
+---
+<section class="page-hero"><div class="container page-hero-inner"><div class="eyebrow eyebrow-light">FIELD TECHNOLOGY</div><h1>Marine platforms</h1><p>Underwater vehicles and research infrastructure supporting observation, exploration and scientific data acquisition.</p><div class="breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><span>Platforms</span></div></div></section>
+<section class="section-pad"><div class="container"><div class="page-intro"><div class="eyebrow">OUR OPERATIONAL INFRASTRUCTURE</div><h2>Tools for reaching<br>the deep ocean.</h2><p>AI4DeepSea draws on a range of marine platforms operated for scientific observation and data collection. Together, they enable access to different environments and mission profiles.</p></div>
+<div class="platform-list">
+{% for item in site.data.platforms %}
+<article class="platform-detail"><div class="platform-detail-image"><img src="{{ item.image | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy"></div><div class="platform-detail-copy"><div class="card-kicker">PLATFORM {{ forloop.index | prepend: '0' }}</div><h2>{{ item.title | escape }}</h2><p>{{ item.description | escape }}</p><a class="text-link" href="mailto:ali.munsif@szn.it?subject=AI4DeepSea%20platform%20information">Enquire about this platform <span>↗</span></a></div></article>
+{% endfor %}
+</div></div></section>

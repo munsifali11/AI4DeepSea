@@ -1,0 +1,18 @@
+---
+title: Research posts
+description: Research notes, methods and field stories from the AI4DeepSea team.
+permalink: /blog.html
+---
+<section class="page-hero"><div class="container page-hero-inner"><div class="eyebrow eyebrow-light">KNOWLEDGE AND METHODS</div><h1>Research posts</h1><p>Technical notes, methods and field stories on deep-sea computer vision, ROV operations and marine biodiversity.</p><div class="breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><span>Research posts</span></div></div></section>
+<section class="section-pad"><div class="container"><div class="blog-toolbar"><div><div class="eyebrow">THE RESEARCH JOURNAL</div><h2>All articles <span class="count-pill">{{ site.posts.size }}</span></h2></div><p>Choose an article to open its full formatted page.</p></div>
+{% if site.posts.size > 0 %}
+<div class="card-grid post-grid blog-grid">
+{% for post in site.posts %}
+<a class="post-card" href="{{ post.url | relative_url }}">
+{% if post.image %}<div class="post-image"><img src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}" loading="lazy"></div>{% endif %}
+<div class="post-card-content"><div class="card-kicker">{{ post.date | date: "%d %B %Y" }} · {{ post.category | escape }}</div><h2>{{ post.title | escape }}</h2><p>{{ post.excerpt | strip_html | escape }}</p><span class="read-more">Read full article <b>→</b></span></div>
+</a>
+{% endfor %}
+</div>
+{% else %}<p>No research posts have been published yet.</p>{% endif %}
+</div></section>

@@ -1,0 +1,14 @@
+- year: '2025'
+  identifier: arXiv:2512.05960
+  title: 'AQUA-Net: Adaptive Frequency Fusion and Illumination Aware Network for Underwater
+    Image Enhancement ↗'
+  url: https://arxiv.org/pdf/2512.05960
+  description: Introduces a lightweight residual encoder–decoder combining Fourier
+    frequency fusion and Retinex-inspired illumination-aware branches for underwater
+    image enhancement, evaluated with a Mediterranean deep-sea video-derived dataset.
+- year: '2026'
+  identifier: Paper
+  title: ''
+  url: '#'
+  description: Curated Mediterranean deep-sea ROV imagery dataset with taxonomic annotations
+    supporting automated detection and benthic organism monitoring.
