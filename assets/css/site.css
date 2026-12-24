@@ -10,7 +10,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:#d9dedc;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
 /* The grey outer gutters frame the complete site on every page. */
 .site-shell{
- width:calc(100% - 56px);
+ width:calc(100% - 160px);
  max-width:1440px;
  min-height:100vh;
  margin:0 auto;
@@ -192,7 +192,7 @@ a.publication-item:hover{background:#edf4f1;text-decoration:none}
  .intro-grid{gap:45px}
 }
 @media(max-width:700px){
- .site-shell{width:calc(100% - 20px)}
+ .site-shell{width:calc(100% - 32px)}
  .container{width:calc(100% - 32px);max-width:560px;margin-left:auto;margin-right:auto}
  .section-pad{padding:68px 0}
  .hero{min-height:620px}.hero-content{padding-block:72px 100px}
