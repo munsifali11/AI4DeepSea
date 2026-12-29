@@ -1,0 +1,44 @@
+---
+layout: page
+title: News
+description: Project news, field updates and announcements from AI4DeepSea.
+permalink: /news.html
+---
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="eyebrow eyebrow-light">AI4DEEPSEA JOURNAL</div>
+    <h1>News</h1>
+    <p>Project announcements, field activities and updates from our marine research and AI development work.</p>
+    <div class="breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><span>News</span></div>
+  </div>
+</section>
+
+<section class="section-pad">
+  <div class="container">
+    {% if site.data.news.size > 0 %}
+    <div class="card-grid news-page-grid">
+      {% for item in site.data.news %}
+      <a class="news-card" href="{{ item.url | relative_url }}">
+        {% if item.image %}
+        <div class="news-image">
+          <img src="{{ item.image | relative_url }}" alt="{{ item.alt | default: item.title | escape }}" loading="lazy">
+        </div>
+        {% endif %}
+        <div class="news-card-content">
+          <div class="card-kicker">AI4DEEPSEA UPDATE</div>
+          <h2>{{ item.title | escape }}</h2>
+          <p>{{ item.description | escape }}</p>
+          <span class="read-more">Read update </span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">
+      <h2>News updates are coming soon.</h2>
+      <p>In the meantime, browse our research posts.</p>
+      <a class="button button-primary" href="{{ '/blog.html' | relative_url }}">Browse Posts →</a>
+    </div>
+    {% endif %}
+  </div>
+</section>

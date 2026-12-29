@@ -1,0 +1,31 @@
+- title: Perseo GTV ROV
+  description: L3Harris–Calzoni work-class remotely operated vehicle configured for
+    underwater observation, manipulation, and biological sample collection.
+  image: /assets/images/perseo-gtv-rov.webp
+  alt: SZN team with the Perseo GTV remotely operated vehicle aboard a research vessel
+  url: /platforms.html
+- title: SeaDragon ROV
+  description: A remotely operated vehicle equipped for deep-sea visual surveys, inspection,
+    and scientific payload operations.
+  image: /assets/images/seadragon-rov.webp
+  alt: SZN SeaDragon remotely operated vehicle with yellow umbilical cable reel
+  url: /platforms.html
+- title: Kongsberg HUGIN 3000 AUV
+  description: An autonomous underwater vehicle supporting systematic seabed mapping
+    and geophysical and visual survey missions.
+  image: /assets/images/hugin-3000-auv.webp
+  alt: Kongsberg HUGIN 3000 autonomous underwater vehicle on launch ramp
+  url: /platforms.html
+- title: Triton 3300/3 MKII crewed submersible
+  description: A crewed submersible designed for direct human observation and scientific
+    exploration below the sea surface.
+  image: /assets/images/triton-submersible.webp
+  alt: Triton 3300/3 MKII crewed submersible in a maintenance hangar
+  url: /platforms.html
+- title: R/V Dohrn research vessel
+  description: The institutional research vessel providing the operational platform
+    for scientific expeditions, deployment, and recovery of marine instrumentation
+    and underwater vehicles.
+  image: /assets/images/rv-dohrn.webp
+  alt: Research vessel R/V Dohrn moored in port
+  url: /platforms.html

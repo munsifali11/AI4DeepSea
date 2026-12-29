@@ -1,0 +1,26 @@
+- title: Data collection and annotation
+  description: Constructed from Mediterranean ROV videos across four locations, DeepSea-Net
+    comprises 4,693 images and 15,652 manually annotated instances spanning 53 categories
+    (52 marine taxa and one debris class) to benchmark underwater organism detection
+    under real-world seabed conditions.
+  image: /assets/images/data-collection-annotation.webp
+  alt: DeepSea-Net annotated Mediterranean ROV frame showing Cidaridae and Scorpaena
+    sp. bounding boxes
+  url: /posts/data-collection-annotation/
+- title: Marine Imaging Workshop 2026
+  description: Presented the AI4DeepSea project at the 7th Marine Imaging Workshop
+    (May 19–21, 2026, Gibraltar), sharing our deep-sea data collection, annotation,
+    and AI-assisted marine biodiversity monitoring workflows with the international
+    marine imaging community.
+  image: /assets/images/marine-imaging-workshop-2026.webp
+  alt: AI4DeepSea project presentation at the 7th Marine Imaging Workshop 2026 in
+    Gibraltar
+  url: /posts/marine-imaging-workshop-2026/
+- title: Mediterranean survey campaigns & data collection
+  description: Field expeditions aboard R/V Dohrn deploying ROV systems across Mediterranean
+    sites to acquire high-resolution benthic video transects and biological imagery
+    for AI-assisted biodiversity monitoring.
+  image: /assets/images/seadragon-rov.webp
+  alt: SZN research team on deck with the SeaDragon ROV during a Mediterranean data
+    collection campaign
+  url: /posts/mediterranean-survey-campaigns/

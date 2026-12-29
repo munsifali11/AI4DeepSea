@@ -1,0 +1,21 @@
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="AI4DeepSea home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>AI4<span>DeepSea</span><small>MARINE AI RESEARCH</small></span>
+    </a>
+    {% assign current_url = page.url | default: '/' %}
+    {% assign is_posts_section = false %}
+    {% if current_url contains '/blog' or current_url contains '/news' or current_url contains '/posts/' %}
+      {% assign is_posts_section = true %}
+    {% endif %}
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}"{% if current_url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/platforms.html' | relative_url }}"{% if current_url contains '/platforms' %} aria-current="page"{% endif %}>Platforms</a>
+      <a href="{{ '/blog.html' | relative_url }}"{% if is_posts_section %} aria-current="page"{% endif %}>News</a>
+      <a href="{{ '/#team' | relative_url }}">Team</a>
+      <a href="{{ '/#publications' | relative_url }}">Publications</a>
+    </nav>
+  </div>
+</header>
